@@ -1,541 +1,635 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone | Universo Gamer</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- CSS personalizado -->
     <link rel="stylesheet" href="./bootstrap/styles_complement.css">
 </head>
 
 <body>
+
+    <!-- MENU DE NAVEGAÇÃO -->
     <header>
-        <section name="barra-navegacao">
-            <nav class="navbar navbar-dark bg-dark fixed-top">
-                <div class="container">
-                    <a class="navbar-brand" href="#">
-                        <img src="./assets/logo_claro.png" alt="Logo Marca" width="45px" height="45px">
+
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="#inicio">
+                    <i class="bi bi-controller"></i>
+                    GAME<span>ZONE</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Início</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#jogos">Jogos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#categorias">Categorias</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#novidades">Novidades</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre">Sobre</a>
+                        </li>
+
+                    </ul>
+
+                    <a href="#jogos" class="btn btn-game ms-lg-3">
+                        Explorar
                     </a>
-                    <div class="img-responsive">
-                        <img src="./assets/letreiro-claro.png" alt="Letreiro Marca" width="30%">
-                    </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-instagram text-white"></i></h4>
-                    </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-youtube text-white"></i></h4>
-                    </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-facebook text-white"></i></h4>
-                    </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-tiktok text-white"></i></h4>
-                    </div>
-                    <div class="icon">
-                        <h4><i class="bi bi-twitter text-white"></i></h4>
-                    </div>
-                    <div class="dropdown">
-                        <button class="btn btn-success dropdown-toggle" type="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            <i class="bi bi-piggy-bank-fill"></i>
-                            Sua Reserva
-                        </button>
-                        <ul class="dropdown-menu dropdown-menu-dark">
-                            <li><a class="dropdown-item active" href="#">Saldo da Conta</a></li>
-                            <li><a class="dropdown-item" href="#">Transações</a></li>
-                            <li><a class="dropdown-item" href="#">CashBack</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Sair do Perfil</a></li>
-                        </ul>
-                    </div>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
-                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
-                        aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar"
-                        aria-labelledby="offcanvasNavbarLabel">
-                        <div class="offcanvas-header">
-                            <img src="./assets/letreiro-claro.png" alt="Marca Digital" width="100%">
-                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
-                                aria-label="Close"></button>
-                        </div>
-                        <div class="offcanvas-body">
-                            <hr>
-                            <div>
-                                <div class="input-group mb-3">
-                                    <span class="input-group-text" id="inputGroup-sizing-default">Email</span>
-                                    <input type="email" class="form-control" aria-label="Sizing example input"
-                                        aria-describedby="inputGroup-sizing-default" id="emailLogin">
-                                </div>
-                                <div class="input-group mb-3">
-                                    <span class="input-group-text" id="inputGroup-sizing-default">Senha</span>
-                                    <input type="password" class="form-control" aria-label="Sizing example input"
-                                        aria-describedby="inputGroup-sizing-default" id="senhaLogin">
-                                </div>
-                                <div class="d-grid gap-2">
-                                    <button class="btn btn-success" type="button" onclick="initializeLogin()">Login</button>
-                                    <button class="btn btn-outline-success" type="button">Cadastrar</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+
                 </div>
-            </nav>
-        </section>
+
+            </div>
+
+        </nav>
+
     </header>
+
+
+    <!-- BANNER PRINCIPAL -->
     <main>
-        <section name="slide-show">
-            <div class="container" style="margin-top: 100px;">
-                <div id="carouselExampleIndicators" class="carousel slide">
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
-                            class="active" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
+
+        <section id="inicio" class="hero">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6">
+
+                        <span class="badge badge-game mb-3">
+                            <i class="bi bi-lightning-fill"></i>
+                            SEU UNIVERSO GAMER
+                        </span>
+
+                        <h1>
+                            ENTRE NO
+                            <span>GAMEZONE</span>
+                        </h1>
+
+                        <p>
+                            Descubra jogos incríveis, explore novos
+                            mundos e fique por dentro das novidades
+                            do universo dos games.
+                        </p>
+
+                        <a href="#jogos" class="btn btn-game btn-lg">
+                            Explorar jogos
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
                     </div>
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <img src="./assets/banner1.png" class="d-block w-100" alt="Promoção Banner 1">
+
+                    <div class="col-lg-6 text-center">
+
+                        <div class="hero-image">
+
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80"
+                                alt="Setup gamer com computador e iluminação">
+
                         </div>
-                        <div class="carousel-item">
-                            <img src="./assets/banner2.png" class="d-block w-100" alt="Promoção Banner 2">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="./assets/banner3.png" class="d-block w-100" alt="Promoção Banner 3">
-                        </div>
+
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Anterior</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOGOS EM DESTAQUE -->
+        <section id="jogos" class="section-game">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>DESCUBRA</span>
+
+                    <h2>Jogos em destaque</h2>
+
+                    <p>
+                        Confira alguns dos jogos mais populares
+                        do universo gamer.
+                    </p>
+
+                </div>
+
+
+                <!-- PESQUISA -->
+                <div class="row justify-content-center mb-4">
+
+                    <div class="col-md-6">
+
+                        <div class="input-group">
+
+                            <span class="input-group-text">
+                                <i class="bi bi-search"></i>
+                            </span>
+
+                            <input type="text" id="pesquisa" class="form-control" placeholder="Pesquisar jogo...">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARDS DOS JOGOS -->
+                <div class="row g-4" id="listaJogos">
+
+
+                    <!-- JOGO 1 -->
+                    <div class="col-md-6 col-lg-4 jogo-item" data-categoria="aventura">
+
+                        <div class="card game-card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=700&q=80"
+                                class="card-img-top" alt="Controle de videogame">
+
+                            <div class="card-body">
+
+                                <span class="game-tag">
+                                    Aventura
+                                </span>
+
+                                <h5 class="card-title">
+                                    Minecraft
+                                </h5>
+
+                                <p class="card-text">
+                                    Explore mundos, construa
+                                    estruturas e viva aventuras.
+                                </p>
+
+                                <a href="https://www.Minecraft.com/" class="btn btn-outline-game">
+                                    Jogar Minecraft
+                                </a>
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- JOGO 2 -->
+                    <div class="col-md-6 col-lg-4 jogo-item" data-categoria="acao">
+
+                        <div class="card game-card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=700&q=80"
+                                class="card-img-top" alt="Computador gamer">
+
+                            <div class="card-body">
+
+                                <span class="game-tag">
+                                    Ação
+                                </span>
+
+                                <h5 class="card-title">
+                                    Fortnite
+                                </h5>
+
+                                <p class="card-text">
+                                    Entre em batalhas, explore
+                                    mapas e jogue com amigos.
+                                </p>
+
+                                <a href="https://www.Fortnite.com/" class="btn btn-outline-game">
+                                    Jogar Fortnite
+                                </a>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- JOGO 3 -->
+                    <div class="col-md-6 col-lg-4 jogo-item" data-categoria="aventura">
+
+                        <div class="card game-card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=80"
+                                class="card-img-top" alt="Controle de videogame moderno">
+
+                            <div class="card-body">
+
+                                <span class="game-tag">
+                                    Aventura
+                                </span>
+
+                                <h5 class="card-title">
+                                    Roblox
+                                </h5>
+
+                                <p class="card-text">
+                                    Descubra experiências criadas
+                                    por jogadores do mundo todo.
+                                </p>
+
+                                <a href="https://www.Roblox.com/" class="btn btn-outline-game">
+                                    Jogar Roblox
+                                </a>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- JOGO 4 -->
+                    <div class="col-md-6 col-lg-4 jogo-item" data-categoria="esportes">
+
+                        <div class="card game-card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=700&q=80"
+                                class="card-img-top" alt="Campo de futebol">
+
+                            <div class="card-body">
+
+                                <span class="game-tag">
+                                    Esportes
+                                </span>
+
+                                <h5 class="card-title">
+                                    EA Sports FC
+                                </h5>
+
+                                <p class="card-text">
+                                    Monte seu time e participe
+                                    de partidas de futebol.
+                                </p>
+
+
+                                <a href="https://www.EA Sports FC.com/" class="btn btn-outline-game">
+                                    Jogar EA Sports FC
+                                </a>
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- JOGO 5 -->
+                    <div class="col-md-6 col-lg-4 jogo-item" data-categoria="corrida">
+
+                        <div class="card game-card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=700&q=80"
+                                class="card-img-top" alt="Carro esportivo">
+
+                            <div class="card-body">
+
+                                <span class="game-tag">
+                                    Corrida
+                                </span>
+
+                                <h5 class="card-title">
+                                    Forza Horizon
+                                </h5>
+
+                                <p class="card-text">
+                                    Acelere em pistas incríveis
+                                    e explore novos lugares.
+                                </p>
+
+                                <a href="https://www.Forza Horizon.com/" class="btn btn-outline-game">
+                                    Jogar Forza Horizon
+                                </a>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- JOGO 6 -->
+                    <div class="col-md-6 col-lg-4 jogo-item" data-categoria="acao">
+
+                        <div class="card game-card h-100">
+
+                            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=80"
+                                class="card-img-top" alt="Estação de jogos">
+
+                            <div class="card-body">
+
+                                <span class="game-tag">
+                                    Ação
+                                </span>
+
+                                <h5 class="card-title">
+                                    Call of Duty
+                                </h5>
+
+                                <p class="card-text">
+                                    Conheça um universo de
+                                    ação e desafios.
+                                </p>
+
+                                <a href="https://www.Call of Duth.com/" class="btn btn-outline-game">
+                                    Jogar Call of Duty
+                                </a>
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p id="mensagem" class="text-center mt-4"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section id="categorias" class="categories-section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>ESCOLHA SEU ESTILO</span>
+
+                    <h2>Categorias</h2>
+
+                    <p>
+                        Encontre jogos de acordo com
+                        seu estilo favorito.
+                    </p>
+
+                </div>
+
+
+                <div class="row g-3 text-center">
+
+                    <div class="col-6 col-md-3">
+
+                        <button class="category-card" data-filtro="acao">
+
+                            <i class="bi bi-lightning-fill"></i>
+
+                            <h5>Ação</h5>
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="col-6 col-md-3">
+
+                        <button class="category-card" data-filtro="aventura">
+
+                            <i class="bi bi-compass-fill"></i>
+
+                            <h5>Aventura</h5>
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="col-6 col-md-3">
+
+                        <button class="category-card" data-filtro="corrida">
+
+                            <i class="bi bi-car-front-fill"></i>
+
+                            <h5>Corrida</h5>
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="col-6 col-md-3">
+
+                        <button class="category-card" data-filtro="esportes">
+
+                            <i class="bi bi-trophy-fill"></i>
+
+                            <h5>Esportes</h5>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-4">
+
+                    <button class="btn btn-outline-game" id="mostrarTodos">
+
+                        Mostrar todos os jogos
+
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Próximo</span>
-                    </button>
+
                 </div>
+
             </div>
+
         </section>
-        <section name="card-produtos">
-            <div class="container" style="margin-top: 20px;">
-                <div class="row row-cols-1 row-cols-md-3 g-4">
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro1.png" class="card-img-top" alt="Promoção 1">
-                            <div class="card-body">
-                                <h5 class="card-title">Planeje Hoje, Colha Amanhã: O Poder dos Juros</h5>
-                                <p class="card-text">
-                                    Começar a investir cedo é o segredo para construir um futuro financeiro sólido. Com
-                                    o
-                                    GoodPay, você pode criar um plano de investimento proporcional aos seus objetivos de
-                                    longo prazo. O tempo é seu maior aliado quando se trata de juros compostos; cada
-                                    pequeno
-                                    valor economizado e investido de forma consistente cresce exponencialmente ao longo
-                                    das
-                                    décadas. Visualize seus sonhos se tornando realidade: uma aposentadoria tranquila, a
-                                    compra de um imóvel ou a educação dos filhos. A chave principal é a disciplina de
-                                    poupar
-                                    regularmente.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 de setembro de 2026</small>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro2.png" class="card-img-top" alt="Promoção 2">
-                            <div class="card-body">
-                                <h5 class="card-title">Economia Inteligente: Transforme Pequenas Atitudes</h5>
-                                <p class="card-text">
-                                    Economizar dinheiro não significa privação, mas sim escolhas conscientes. Analise
-                                    seus
-                                    hábitos de consumo diários e identifique oportunidades para cortar gastos
-                                    desnecessários. Peça descontos, compare preços e evite compras por impulso. O
-                                    GoodPay
-                                    oferece ferramentas para rastrear suas despesas e criar orçamentos personalizados,
-                                    ajudando você a visualizar para onde seu dinheiro está indo. Cada real poupado com
-                                    inteligência pode ser direcionado para uma reserva de emergência ou para um fundo de
-                                    investimento focado no seu longo prazo.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 de setembro de 2026</small>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro3.png" class="card-img-top" alt="Promoção 3">
-                            <div class="card-body">
-                                <h5 class="card-title">Diversifique para Crescer: Proteja seu Patrimônio</h5>
-                                <p class="card-text">
-                                    Para investidores experientes ou iniciantes, a diversificação é fundamental para
-                                    gerenciar riscos. Ao distribuir seu capital entre diferentes classes de ativos, como
-                                    ações, renda fixa e fundos imobiliários, você reduz a exposição à volatilidade de um
-                                    único mercado. O GoodPay ajuda a analisar seu portfólio de forma proporcional e
-                                    identificar oportunidades alinhadas ao seu perfil de risco. Entenda como cada ativo
-                                    se
-                                    comporta em diferentes cenários econômicos e rebalanceie sua carteira periodicamente
-                                    para garantir e proteger seus lucros reais.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 setembro 2026</small>
-                            </div>
-                        </div>
-                    </div>
+
+
+        <!-- NOVIDADES -->
+        <section id="novidades" class="news-section">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span>FIQUE ATUALIZADO</span>
+
+                    <h2>Novidades gamer</h2>
+
+                    <p>
+                        Conteúdos para quem acompanha
+                        o mundo dos games.
+                    </p>
+
                 </div>
-            </div>
-            <div class="container" style="margin-top: 20px;">
-                <div class="row row-cols-1 row-cols-md-3 g-4">
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro4.png" class="card-img-top" alt="Promoção 4">
-                            <div class="card-body">
-                                <h5 class="card-title">Diversifique para Crescer: Proteja seu Patrimônio</h5>
-                                <p class="card-text">
-                                    Para investidores experientes ou iniciantes, a diversificação é fundamental para
-                                    gerenciar riscos. Ao distribuir seu capital entre diferentes classes de ativos, como
-                                    ações, renda fixa e fundos imobiliários, você reduz a exposição à volatilidade de um
-                                    único mercado. O GoodPay ajuda a analisar seu portfólio de forma proporcional e
-                                    identificar oportunidades alinhadas ao seu perfil de risco. Entenda como cada ativo
-                                    se comporta em diferentes cenários econômicos e rebalanceie sua carteira
-                                    periodicamente para garantir e proteger seus lucros reais.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 de setembro de 2026</small>
-                            </div>
+
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+
+                        <div class="news-card">
+
+                            <i class="bi bi-controller"></i>
+
+                            <h5>Novos jogos</h5>
+
+                            <p>
+                                Descubra jogos e experiências
+                                que estão chegando.
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro5.png" class="card-img-top" alt="Promoção 2">
-                            <div class="card-body">
-                                <h5 class="card-title">Segurança Financeira: Estabeleça sua Reserva Base</h5>
-                                <p class="card-text">
-                                    A base de uma vida financeira saudável é uma reserva de emergência robusta,
-                                    equivalente a pelo menos três a seis meses de suas despesas essenciais. Este fundo
-                                    serve como proteção contra imprevistos, como desemprego, despesas médicas ou reparos
-                                    urgentes. O GoodPay oferece recursos para ajudá-lo a automatizar suas economias e
-                                    atingir essa meta de forma progressiva. Ter essa segurança permite que você navegue
-                                    por momentos difíceis com menos estresse e continue focando em seus objetivos de
-                                    longo prazo com muito mais paz de espírito e foco.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 de setembro de 2026</small>
-                            </div>
+
+
+                    <div class="col-md-4">
+
+                        <div class="news-card">
+
+                            <i class="bi bi-pc-display"></i>
+
+                            <h5>Universo gamer</h5>
+
+                            <p>
+                                Conheça equipamentos e
+                                novidades da tecnologia.
+                            </p>
+
                         </div>
+
                     </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro6.png" class="card-img-top" alt="Promoção 3">
-                            <div class="card-body">
-                                <h5 class="card-title">Compras Descomplicadas e Sem Sustos</h5>
-                                <p class="card-text">
-                                    Ir às compras deve ser um momento de satisfação, não de ansiedade na hora de passar
-                                    o cartão. O GoodPay ajuda você a manter o controle absoluto dos seus limites e saldo
-                                    disponível em tempo real. Planeje suas idas ao shopping ou ao supermercado com um
-                                    teto de gastos já definido no aplicativo, evitando surpresas indesejadas no final do
-                                    mês. Compre aquela roupa nova, invista em bons produtos e aproveite ofertas sabendo
-                                    que tudo se encaixa perfeitamente no seu planejamento financeiro. Compre com
-                                    confiança, segurança e muita responsabilidade.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 setembro 2026</small>
-                            </div>
+
+
+                    <div class="col-md-4">
+
+                        <div class="news-card">
+
+                            <i class="bi bi-people-fill"></i>
+
+                            <h5>Comunidade</h5>
+
+                            <p>
+                                Compartilhe sua paixão
+                                por jogos e diversão.
+                            </p>
+
                         </div>
+
                     </div>
+
                 </div>
+
             </div>
-            <div class="container" style="margin-top: 20px;">
-                <div class="row row-cols-1 row-cols-md-3 g-4">
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro7.png" class="card-img-top" alt="Promoção 4">
-                            <div class="card-body">
-                                <h5 class="card-title">Liberdade para Viver, Controle para Gastar</h5>
-                                <p class="card-text">
-                                    A tão sonhada liberdade financeira começa com atitudes responsáveis no presente. O
-                                    GoodPay foi desenhado para quem deseja aproveitar a vida ao máximo, seja pegando a
-                                    estrada ou curtindo a cidade, sem perder as rédeas do próprio dinheiro. Nossa
-                                    plataforma ensina que estabelecer limites não é uma restrição, mas sim a garantia de
-                                    que você terá recursos para fazer o que ama continuamente. Gaste de forma
-                                    consciente, alinhe seus desejos às suas possibilidades e descubra como o equilíbrio
-                                    é a chave para uma vida longa e repleta de realizações.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 de setembro de 2026</small>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro8.png" class="card-img-top" alt="Promoção 2">
-                            <div class="card-body">
-                                <h5 class="card-title">Gaste em Experiências, Não em Dívidas</h5>
-                                <p class="card-text">
-                                    O bem-estar verdadeiro muitas vezes vem daquilo que vivemos, não apenas daquilo que
-                                    possuímos. Uma viagem de carro ao pôr do sol, um jantar diferente ou um show
-                                    inesquecível são memórias que duram para sempre. O GoodPay incentiva você a
-                                    priorizar investimentos nessas experiências ricas e transformadoras, fugindo da
-                                    armadilha do consumismo por impulso e das dívidas de cartão de crédito. Aprenda a
-                                    poupar com propósito e direcione seu capital para criar momentos valiosos,
-                                    garantindo um estilo de vida sustentável, feliz e totalmente no azul.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 de setembro de 2026</small>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100">
-                            <img src="./assets/quadro9.png" class="card-img-top" alt="Promoção 3">
-                            <div class="card-body">
-                                <h5 class="card-title">Equilíbrio Financeiro para a Vida Real</h5>
-                                <p class="card-text">
-                                    Na correria do dia a dia, equilibrar os pratos da vida pessoal, profissional e
-                                    financeira é um grande desafio. O aplicativo GoodPay surge como o assistente ideal
-                                    para a vida real, conectando você às melhores práticas de gestão do dinheiro na
-                                    palma da sua mão. Com recursos rápidos, interface amigável e dicas personalizadas,
-                                    ele simplifica o complexo mundo das finanças. Alcance a harmonia perfeita entre
-                                    poupar para o futuro e desfrutar do agora. Baixe o aplicativo, organize-se e veja
-                                    como é fácil e prático conquistar sua tão sonhada paz.
-                                </p>
-                            </div>
-                            <div class="card-footer">
-                                <small class="text-body-secondary">Atualizado em 24 setembro 2026</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+
         </section>
-        <section name="card-sobrenos">
-            <div class="container bg-teal-100" style="margin-top:20px;">
-                <ul class="nav nav-tabs bg-light">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#infografico">Infográfico</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#historico">Histórico</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Equipe</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link disabled" aria-disabled="true">Contato</a>
-                    </li>
-                </ul>
-                <div class="card" style="width: 100%;" id="infografico">
-                    <div class="card mb-3" style="max-width: 100%;">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="./assets/info-grafico.png" class="img-fluid rounded-start"
-                                    alt="Mecanica de Promoções" width="100%">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h5 class="card-title">Como funciona a Mecânica de Promoções</h5>
-                                    <p class="card-text">
-                                        No GoodPay, acreditamos que a educação financeira é a chave para o sucesso. Por
-                                        isso, oferecemos uma plataforma completa que combina aprendizado, planejamento e
-                                        execução. Nossos usuários têm acesso a conteúdos exclusivos, ferramentas de
-                                        gestão financeira e suporte personalizado para ajudá-los a alcançar seus
-                                        objetivos. Com o GoodPay, você pode aprender a investir, economizar e gastar de
-                                        forma inteligente, garantindo um futuro financeiro sólido e próspero.
-                                    </p>
-                                    <p class="card-text"><small class="text-body-secondary">Atualiazado em 25 de
-                                            setembro de 2026</small></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="card" style="width: 100%;" id="historico">
-                    <div class="card mb-3" style="max-width: 100%;">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="./assets/posts.jpeg" class="img-fluid rounded-start"
-                                    alt="Mecanica de Promoções" width="100%">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h5 class="card-title">Como funciona a Mecânica de Promoções</h5>
-                                    <p class="card-text">
-                                        No GoodPay, acreditamos que a educação financeira é a chave para o sucesso. Por
-                                        isso, oferecemos uma plataforma completa que combina aprendizado, planejamento e
-                                        execução. Nossos usuários têm acesso a conteúdos exclusivos, ferramentas de
-                                        gestão financeira e suporte personalizado para ajudá-los a alcançar seus
-                                        objetivos. Com o GoodPay, você pode aprender a investir, economizar e gastar de
-                                        forma inteligente, garantindo um futuro financeiro sólido e próspero.
-                                    </p>
-                                    <p class="card-text"><small class="text-body-secondary">Atualiazado em 25 de
-                                            setembro de 2026</small></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="card" style="width: 100%;" id="equipe">
-                    <div class="container text-center">
-                        <div class="row row-cols-4">
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/amandys.jpeg" class="card-img-top" alt="Amanda Vassoleri"
-                                        width="640px" height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Amandys (Amanda Vassoleri)</h3>
-                                        <p class="card-text">Desenvolvedora de Software à mais de 2 anos,
-                                            focada em criar soluções inovadoras e eficientes. Sempre calada mas muito
-                                            eficiente, focada em criar soluções inovadoras e eficientes.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/Ana.jpeg" class="card-img-top" alt="Ana Padilha" width="640px"
-                                        height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Padilhão (Ana Padilha)</h3>
-                                        <p class="card-text">
-                                            Desendolvedora nervosa, mas muito eficiente, focada em criar soluções
-                                            inovadoras e eficientes. Cooperativa e sempre disposta a ajudar a equipe a
-                                            alcançar os objetivos do projeto.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/calebe.jpeg" class="card-img-top" alt="Ana Padilha" width="640px"
-                                        height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Calebe (Calebe Porfilio)</h3>
-                                        <p class="card-text">
-                                            Desenvolvedor tecnico, focado em criar soluções inovadoras e eficientes.
-                                            Sempre calado mas muito eficiente, focado em criar soluções inovadoras e
-                                            eficientes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/eduardo.jpeg" class="card-img-top" alt="Ana Padilha"
-                                        width="640px" height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Eduardo (Eduardo Pedroso)</h3>
-                                        <p class="card-text">
-                                            Fã do Corinthians, desenvolvedor técnico, focado em criar soluções
-                                            inovadoras e
-                                            eficientes. Sempre calado mas muito eficiente, focado em criar soluções
-                                            inovadoras e eficientes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/Gabs.jpeg" class="card-img-top" alt="Ana Padilha" width="640px"
-                                        height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Gabs (Gabriel Cunha)</h3>
-                                        <p class="card-text">
-                                            Sempre falante este dev é um cara fora de serie, focado em criar soluções
-                                            inovadoras e eficientes. Sempre calado mas muito eficiente, focado em criar
-                                            soluções inovadoras e eficientes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/bueno.jpeg" class="card-img-top" alt="Ana Padilha" width="640px"
-                                        height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Bueno (Eduardo Bueno)</h3>
-                                        <p class="card-text">
-                                            Amigo inseparavel do Gabs, desenvolvedor tecnico, focado em criar soluções
-                                            inovadoras e eficientes. Sempre falante mas muito eficiente, focado em criar
-                                            soluções inovadoras e eficientes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/Alao.jpeg" class="card-img-top" alt="Ana Padilha" width="640px"
-                                        height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Alão (Gabriel Alão)</h3>
-                                        <p class="card-text">
-                                            Amigo inseparavel do Eduardo, soluções inovadoras e
-                                            eficientes. Sempre calado na maioria das vezes mas muito eficiente, focado
-                                            em criar soluções
-                                            inovadoras e eficientes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/Thiery.jpeg" class="card-img-top" alt="Ana Padilha" width="640px"
-                                        height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Thierry (Thierry Henry)</h3>
-                                        <p class="card-text">
-                                            Fã do Palmeiras e vive ligado no futebol, desenvolvedor técnico, focado em
-                                            criar soluções inovadoras e eficientes. Sempre falante e besteira é com ele,
-                                            mas muito eficiente,focado em criar soluções inovadoras e eficientes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card" style="width: 18rem;">
-                                    <img src="./assets/matheus.jpeg" class="card-img-top" alt="Ana Padilha"
-                                        width="640px" height="420px">
-                                    <div class="card-body">
-                                        <h3 class="card-title">Matheus (Matheus Cruz)</h3>
-                                        <p class="card-text">
-                                            Desenvolvedor técnico, focado em criar soluções inovadoras e eficientes.
-                                            Sempre calado mas muito eficiente, focado em criar soluções inovadoras e
-                                            eficientes. Piadista e adora trocadilhos sem muito nexo.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+
+
+        <!-- SOBRE -->
+        <section id="sobre" class="about-section">
+
+            <div class="container text-center">
+
+                <i class="bi bi-controller about-icon"></i>
+
+                <h2>Sobre o GameZone</h2>
+
+                <p>
+                    O GameZone é uma plataforma criada para
+                    apresentar jogos, categorias e novidades
+                    do universo gamer. Nosso objetivo é reunir
+                    informações e diversão em um só lugar.
+                </p>
+
+                <a href="#inicio" class="btn btn-game">
+                    Voltar ao início
+                </a>
+
             </div>
+
         </section>
+
     </main>
-    <footer>
-        <script src="./engine/index.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-            crossorigin="anonymous"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
-            integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
-            crossorigin="anonymous"></script>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container text-center">
+
+            <h4>
+                <i class="bi bi-controller"></i>
+                GAME<span>ZONE</span>
+            </h4>
+
+            <p>
+                Seu universo gamer começa aqui.
+            </p>
+
+            <div class="social-icons">
+
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-youtube"></i>
+                <i class="bi bi-discord"></i>
+
+            </div>
+
+            <hr>
+
+            <p class="mb-0">
+                © 2026 GameZone - Projeto acadêmico.
+            </p>
+
+        </div>
+
     </footer>
+
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- JAVASCRIPT PERSONALIZADO -->
+    <script src="./engine/index.js"></script>
+
 </body>
 
 </html>
